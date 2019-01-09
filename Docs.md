@@ -1,7 +1,5 @@
-Welcome to the jf-cardoso.github.io wiki!
-
-Docs
-----
+Docs for this site
+------------------
 
 * [jekyll](https://jekyllrb.com/docs/)
 * [Liquid](https://shopify.github.io/liquid/)
